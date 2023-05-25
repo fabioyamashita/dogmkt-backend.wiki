@@ -1,4 +1,4 @@
-# Using rewire to mock non-exported functions (private functions)
+# Using rewire to mock and test non-exported functions
 
 ## The problem
 
