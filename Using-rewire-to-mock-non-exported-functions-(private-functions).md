@@ -1,6 +1,6 @@
 # Using rewire to mock non-exported functions (private functions)
 
-## What problem was I facing?
+## The problem
 
 * I couldn't call non-exported (private) functions in my tests.
 * I couldn't mock functions that called other functions (the tests were calling the internal functions).
