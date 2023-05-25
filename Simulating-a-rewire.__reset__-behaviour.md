@@ -1,4 +1,4 @@
-# Simulating a rewire reset()
+# Simulating a rewire reset() behaviour
 
 ## The problem
 
