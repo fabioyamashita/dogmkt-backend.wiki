@@ -9,7 +9,7 @@
 
 * [rewire](https://www.npmjs.com/package/rewire)
 
-Installing this package, I was able to test and mock private functions (for this to work, the functions **MUST NOT** be declared as `const`).
+Installing this package, I was able to test and mock private functions (for this to work, the functions **MUST NOT** be declared as `const` in the module).
 
 ## Examples
 
