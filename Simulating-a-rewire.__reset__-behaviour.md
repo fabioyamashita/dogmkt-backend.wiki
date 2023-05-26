@@ -8,7 +8,7 @@ In a test suite, I encountered an issue while trying to create two tests using t
 
 After seeking a solution, I came across a [suggestion](https://github.com/jhnns/rewire/issues/71) to call rewire() again. However, simply calling rewire() didn't fully resolve the problem.
 
-To make it work, I had to, in addition to calling rewire() again, set the module I was exporting to `undefined` for each test.
+To make it work, I had to, in addition to calling rewire() again, set the module I was importing to `undefined` for each test.
 
 ## Example
 
