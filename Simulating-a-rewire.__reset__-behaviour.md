@@ -22,7 +22,7 @@ To make it work, I had to, in addition to calling rewire() again, set the module
   });
 ```
 
-You can see the full example here.
+You can access the complete example at:
 
 ## Reference
 https://github.com/jhnns/rewire/issues/71
