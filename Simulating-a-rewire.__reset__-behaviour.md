@@ -1,5 +1,3 @@
-# Simulating a rewire reset() behaviour
-
 # The problem
 
 In a test suite, I encountered an issue while trying to create two tests using the same function but with different behaviors.
