@@ -18,7 +18,6 @@ To make it work, I had to, in addition to calling rewire() again, set the module
   });
 
   afterEach(() => {
-    jest.clearAllMocks();
     authController = undefined;
   });
 ```
